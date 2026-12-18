@@ -1,0 +1,19 @@
+customer_id,name,email,phone,city,join_date,amount
+001,Arun Kumar,arun@example.com,9876543210,Chennai,2026-01-15,2500
+002,Priya S,priya@example.com,+91 98765 43211,Madurai,16/01/2026,1800
+003,Karthik R,karthik@example,9876543212,Coimbatore,2026-01-18,3200
+004, Divya M ,divya@example.com,9876543213,Trichy,19-01-2026,950
+002,Priya S,priya@example.com,+91 98765 43211,Madurai,16/01/2026,1800
+005,Suresh,suresh@example.com,12345,Salem,2026-01-22,4100
+006,Meena,,9876543215,Chennai,23 Jan 2026,2750
+007,Vijay P,vijay@example.com,9876543216,Erode,2026-01-25,1200
+008,Lakshmi,lakshmi@example.com,9876543217,,26/01/2026,3600
+009,Rahul,rahul.example.com,9876543218,Vellore,2026-01-28,2100
+010,Anitha,anitha@example.com,9876543219,Chennai,29/01/2026,
+011,Ganesh,ganesh@example.com,9876543220,Madurai,2026-02-01,5300
+007,Vijay P,vijay@example.com,9876543216,Erode,2026-01-25,1200
+012,Nithya,nithya@example.com,9876543221, Salem,03/02/2026,1650
+013,Bala,bala@example.com,9876543222,Trichy,2026-02-05,2900
+014,Sangeetha,sangeetha@example.com,9876543223,Chennai,06/02/2026,3450
+015,Mohan,mohan@example.com,9876543224,Coimbatore,2026-02-08,780
+016,Revathi,revathi@example.com,9876543225,Erode,09/02/2026,2200
