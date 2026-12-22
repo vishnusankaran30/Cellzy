@@ -1,0 +1,8 @@
+# Render reads this file: New > Blueprint > choose this repository
+services:
+  - type: web
+    name: cellzy
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /_stcore/health
